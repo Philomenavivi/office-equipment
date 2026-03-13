@@ -1,0 +1,29 @@
+/*reset */
+*{
+    margin: 0%;
+    color: blueviolet;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/*body*/
+body{
+    background: none;
+    color: blue;
+    line-height: 30px;
+}
+/*header*/
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px, 90px;
+    background-color: chartreuse;
+    color: blueviolet;
+}
+
+/*logo*/
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
